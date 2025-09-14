@@ -1,0 +1,228 @@
+.knap.min-computer-link {
+  background: #14213d !important;
+  color: #fff !important;
+  border: none;
+  border-radius: 12px;
+  padding: 0.7em 2em;
+  font-size: 1.1rem;
+  font-weight: bold;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  margin: 1rem 0;
+  display: inline-block;
+}
+.knap.min-computer-link:hover {
+  background: #0d1830 !important;
+}
+h1,
+h2,
+h3 {
+  color: #14213d !important; /* mørk navyblå */
+}
+html,
+body {
+  background-color: rgb(245, 233, 218) !important;
+  min-height: 100vh;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+}
+.centered,
+.centered h3,
+.centered p {
+  text-align: center !important;
+}
+.white-text {
+  color: white !important;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-align: left;
+}
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 2rem;
+  margin: 1rem 0;
+  /* color fjernet for at undgå konflikt med navyblå */
+}
+
+h2 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 2rem;
+  margin: 0.75rem 0;
+  /* color fjernet for at undgå konflikt med navyblå */
+}
+p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin: 0.5rem 0;
+  font-style: italic;
+}
+ul {
+  list-style-type: disc;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 2rem;
+  line-height: 1.6;
+  font-style: italic;
+  padding-left: 60px;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  padding: 0.5rem;
+  /* text-align: left; fjernet for ikke at overskrive .centered */
+}
+
+h1,
+h2,
+h3 {
+  display: inline-block;
+  padding-bottom: 0.3em;
+  margin-bottom: 0.7em;
+  /* text-align: center; fjernet for ikke at overskrive .centered */
+}
+
+h2,
+h3 {
+  width: 50%;
+}
+p,
+ul {
+  background-color: rgb(245, 233, 218);
+  border-radius: 8px;
+  margin: 1.5rem;
+  text-align: left;
+  font-style: normal;
+}
+.index {
+  background-color: rgb(245, 233, 218);
+}
+
+.min_computer {
+  background-color: rgb(245, 233, 218);
+}
+
+.operativsystemer {
+  background-color: rgb(245, 233, 218);
+}
+
+.komponenter {
+  background-color: rgb(245, 233, 218);
+}
+
+.galleri {
+  background-color: rgb(245, 233, 218);
+}
+.h2operativ {
+  color: white;
+}
+
+.mac-overskrift {
+  color: white; /* Vælg den farve du ønsker */
+}
+
+.windows-overskrift {
+  color: white; /* Vælg den farve du ønsker */
+}
+
+.hvid-overskrift {
+  color: white;
+}
+
+.computere-i-hjemmetS {
+  color: white;
+}
+
+nav ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+/* text-align: center fjernet fra main og body for at tillade venstrejustering */
+
+.credit-box {
+  display: none;
+}
+
+.index .credit-box {
+  display: block;
+  position: fixed;
+  left: 50%;
+  bottom: 30px;
+  transform: translateX(-50%);
+  background: #0d1830;
+  color: white;
+  padding: 0.7em 2em;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+.index nav ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5em; /* giver lidt luft mellem linksene */
+}
+
+.index nav ul li {
+  width: auto;
+}
+ul {
+  list-style-type: none;
+  text-align: center;
+  font-size: 1.2rem;
+}
+h1,
+h2,
+h3 {
+  text-align: left !important;
+}
+
+main,
+body {
+  text-align: center;
+}
+.left-align {
+  text-align: left !important;
+  display: block !important;
+}
+.knap {
+  background: #0d1830;
+  color: #fff;
+  padding: 0.7em 2em;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  margin: 1rem 0;
+  display: inline-block;
+  font-weight: bold;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+}
+.knap:hover {
+  background: #0d1830;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+}
